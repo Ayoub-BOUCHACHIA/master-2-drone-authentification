@@ -1,0 +1,787 @@
+<html>
+<head>
+<meta name="viewport" content="initial-scale=1.0, user-scalable=no" />
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<title>Google Maps - gmplot</title>
+<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?libraries=visualization"></script>
+<script type="text/javascript">
+    function initialize() {
+        var map = new google.maps.Map(document.getElementById("map_canvas"), {
+            zoom: 16,
+            center: new google.maps.LatLng(36.715947, 3.184400)
+        });
+
+        new google.maps.Polyline({
+            clickable: false,
+            geodesic: true,
+            strokeColor: "#6495ED",
+            strokeOpacity: 1.000000,
+            strokeWeight: 2,
+            map: map,
+            path: [
+                new google.maps.LatLng(36.715947, 3.184400),
+                new google.maps.LatLng(36.715947, 3.184400),
+                new google.maps.LatLng(36.715946, 3.184402),
+                new google.maps.LatLng(36.715944, 3.184406),
+                new google.maps.LatLng(36.715938, 3.184421),
+                new google.maps.LatLng(36.715934, 3.184431),
+                new google.maps.LatLng(36.715925, 3.184458),
+                new google.maps.LatLng(36.715919, 3.184473),
+                new google.maps.LatLng(36.715913, 3.184490),
+                new google.maps.LatLng(36.715900, 3.184526),
+                new google.maps.LatLng(36.715885, 3.184566),
+                new google.maps.LatLng(36.715868, 3.184609),
+                new google.maps.LatLng(36.715851, 3.184655),
+                new google.maps.LatLng(36.715824, 3.184726),
+                new google.maps.LatLng(36.715806, 3.184775),
+                new google.maps.LatLng(36.715787, 3.184824),
+                new google.maps.LatLng(36.715759, 3.184899),
+                new google.maps.LatLng(36.715741, 3.184950),
+                new google.maps.LatLng(36.715712, 3.185025),
+                new google.maps.LatLng(36.715693, 3.185076),
+                new google.maps.LatLng(36.715665, 3.185153),
+                new google.maps.LatLng(36.715646, 3.185204),
+                new google.maps.LatLng(36.715628, 3.185254),
+                new google.maps.LatLng(36.715600, 3.185330),
+                new google.maps.LatLng(36.715581, 3.185380),
+                new google.maps.LatLng(36.715562, 3.185430),
+                new google.maps.LatLng(36.715534, 3.185505),
+                new google.maps.LatLng(36.715515, 3.185555),
+                new google.maps.LatLng(36.715496, 3.185604),
+                new google.maps.LatLng(36.715478, 3.185654),
+                new google.maps.LatLng(36.715459, 3.185704),
+                new google.maps.LatLng(36.715440, 3.185753),
+                new google.maps.LatLng(36.715412, 3.185828),
+                new google.maps.LatLng(36.715393, 3.185878),
+                new google.maps.LatLng(36.715375, 3.185928),
+                new google.maps.LatLng(36.715356, 3.185976),
+                new google.maps.LatLng(36.715340, 3.186013),
+                new google.maps.LatLng(36.715330, 3.186042),
+                new google.maps.LatLng(36.715325, 3.186060),
+                new google.maps.LatLng(36.715323, 3.186065),
+                new google.maps.LatLng(36.715323, 3.186062),
+                new google.maps.LatLng(36.715324, 3.186051),
+                new google.maps.LatLng(36.715326, 3.186033),
+                new google.maps.LatLng(36.715330, 3.186004),
+                new google.maps.LatLng(36.715332, 3.185987),
+                new google.maps.LatLng(36.715336, 3.185948),
+                new google.maps.LatLng(36.715342, 3.185905),
+                new google.maps.LatLng(36.715347, 3.185858),
+                new google.maps.LatLng(36.715353, 3.185809),
+                new google.maps.LatLng(36.715359, 3.185758),
+                new google.maps.LatLng(36.715366, 3.185706),
+                new google.maps.LatLng(36.715369, 3.185680),
+                new google.maps.LatLng(36.715376, 3.185627),
+                new google.maps.LatLng(36.715382, 3.185573),
+                new google.maps.LatLng(36.715390, 3.185518),
+                new google.maps.LatLng(36.715397, 3.185464),
+                new google.maps.LatLng(36.715403, 3.185409),
+                new google.maps.LatLng(36.715410, 3.185354),
+                new google.maps.LatLng(36.715417, 3.185299),
+                new google.maps.LatLng(36.715424, 3.185244),
+                new google.maps.LatLng(36.715431, 3.185188),
+                new google.maps.LatLng(36.715440, 3.185106),
+                new google.maps.LatLng(36.715447, 3.185050),
+            ]
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715947299999996, 3.1843997),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7159471, 3.1843998),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715945899999994, 3.1844021000000002),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7159439, 3.1844064999999997),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715937700000005, 3.1844206),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7159338, 3.1844306000000002),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715924799999996, 3.1844575),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715919299999996, 3.1844731),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7159132, 3.1844897),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715899799999995, 3.1845258999999997),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715884700000004, 3.184566),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7158684, 3.1846091),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7158511, 3.1846547999999997),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715824299999994, 3.184726),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715806, 3.1847745),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7157875, 3.1848242),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7157595, 3.1848991),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7157407, 3.1849496),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715712200000006, 3.1850254000000002),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7156931, 3.1850762),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7156649, 3.1851528),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.71564620000001, 3.1852037),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715627600000005, 3.1852544),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7155999, 3.1853298999999997),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7155812, 3.1853799),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715562299999995, 3.1854298),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7155341, 3.1855048),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7155153, 3.1855547000000004),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7154964, 3.1856044999999997),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7154776, 3.1856541000000003),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715458899999994, 3.1857037999999998),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7154403, 3.1857534),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7154123, 3.1858281),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153935, 3.1858781),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153748, 3.1859283),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153559, 3.1859755),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715340399999995, 3.1860129),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715329700000005, 3.1860423),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153245, 3.1860597),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153234, 3.1860652000000003),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153229, 3.1860619999999997),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715324100000004, 3.1860513),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153263, 3.1860325),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.71532979999999, 3.1860037999999995),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715331899999995, 3.1859865000000003),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153365, 3.1859481),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153418, 3.1859051),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153474, 3.1858584),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153533, 3.185809),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153594, 3.1857583),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153657, 3.1857064),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153689, 3.18568),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153755, 3.1856266),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715382399999996, 3.1855726000000004),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7153895, 3.1855182),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715396500000004, 3.1854636000000003),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7154034, 3.1854089),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715410299999995, 3.1853539),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7154173, 3.1852989),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.71542410000001, 3.1852438),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.715430600000005, 3.1851884999999998),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7154404, 3.1851057000000003),
+            radius: 7
+        });
+
+        new google.maps.Circle({
+            strokeColor: '#6E2142',
+            strokeOpacity: 1.0,
+            strokeWeight: 1,
+            fillColor: '#6E2142',
+            fillOpacity: 0.3,
+            map: map,
+            center: new google.maps.LatLng(36.7154471, 3.1850504),
+            radius: 7
+        });
+
+    }
+</script>
+</head>
+<body style="margin:0px; padding:0px;" onload="initialize()">
+    <div id="map_canvas" style="width: 100%; height: 100%;" />
+</body>
+</html>
