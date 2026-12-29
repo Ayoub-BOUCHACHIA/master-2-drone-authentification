@@ -9,7 +9,7 @@ This project originated as a **Master 2 Final-Year Thesis (Projet de Fin d'Étud
 | Name | Role | Contact / Profile |
 | :--- | :--- | :--- |
 | **Ayoub BOUCHACHIA** | Co-Author, System Design, Data Collection, GAN Modeling & Real-Time Simulation | [@Ayoub-BOUCHACHIA](https://github.com/Ayoub-BOUCHACHIA) |
-| **Charaf Eddine GHEMARI** | Co-Author, System Design, Data Collection, GAN Modeling & Real-Time Simulation | — |
+| **Charaf Eddine GHEMARI** | Co-Author, System Design, Data Collection, GAN Modeling & Real-Time Simulation | [LinkedIn](https://dz.linkedin.com/in/charaf-eddine-ghemari) |
 
 ---
 
@@ -17,12 +17,12 @@ This project originated as a **Master 2 Final-Year Thesis (Projet de Fin d'Étud
 
 We gratefully acknowledge the guidance, feedback, and academic evaluation provided by our supervisors and jury members at **USTHB**:
 
-| Name | Role | Affiliation |
-| :--- | :--- | :--- |
-| **Mme B. ZEBBANE** | Thesis Co-Supervisor (*Encadreur*) | Department of Computer Science, FEI, USTHB |
-| **Mme S. MEDJADBA** | Thesis Co-Supervisor (*Encadreur*) | Department of Computer Science, FEI, USTHB |
-| **S. MAZOUZ** | Defense Jury Member | Department of Computer Science, FEI, USTHB |
-| **OUROUA** | Defense Jury Member | Department of Computer Science, FEI, USTHB |
+| Name | Role | Affiliation | Profile |
+| :--- | :--- | :--- | :--- |
+| **Mme Bahia ZEBBANE** (`B. ZEBBANE`) | Thesis Co-Supervisor (*Encadreur*) | Department of Computer Science, FEI, USTHB | [LinkedIn](https://dz.linkedin.com/in/bahia-zebbane-28a009153) |
+| **Mme S. MEDJADBA** | Thesis Co-Supervisor (*Encadreur*) | Department of Computer Science, FEI, USTHB | — |
+| **S. MAZOUZ** | Defense Jury Member | Department of Computer Science, FEI, USTHB | — |
+| **OUROUA** | Defense Jury Member | Department of Computer Science, FEI, USTHB | — |
 
 ---
 

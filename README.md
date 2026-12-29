@@ -126,8 +126,8 @@ If you reference this thesis, dataset, or authentication approach in academic wo
 
 ## Authors & Contributing
 
-- **Authors:** Ayoub BOUCHACHIA & Charaf Eddine GHEMARI
-- **Supervisors:** Mme B. ZEBBANE & Mme S. MEDJADBA (USTHB)
+- **Authors:** [Ayoub BOUCHACHIA](https://github.com/Ayoub-BOUCHACHIA) & [Charaf Eddine GHEMARI](https://dz.linkedin.com/in/charaf-eddine-ghemari)
+- **Supervisors:** [Mme Bahia ZEBBANE](https://dz.linkedin.com/in/bahia-zebbane-28a009153) & Mme S. MEDJADBA (USTHB)
 - See [`CONTRIBUTORS.md`](CONTRIBUTORS.md) for full academic credits and acknowledgments.
 - Interested in contributing? Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening an issue or Pull Request.
 
